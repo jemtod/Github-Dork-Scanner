@@ -1,0 +1,28 @@
+$ python -m unittest discover -s tests -v
+test_authentication_fails_without_retry (test_scanner.ScannerTests.test_authentication_fails_without_retry) ... ok
+test_cli_combines_sources_and_repo_queries (test_scanner.ScannerTests.test_cli_combines_sources_and_repo_queries) ... ok
+test_cli_partial_result_exit_code (test_scanner.ScannerTests.test_cli_partial_result_exit_code) ... ok
+test_cli_validates_arguments (test_scanner.ScannerTests.test_cli_validates_arguments) ... ok
+test_configurable_cap (test_scanner.ScannerTests.test_configurable_cap) ... ok
+test_dork_file_has_more_than_fifty_unique_queries (test_scanner.ScannerTests.test_dork_file_has_more_than_fifty_unique_queries) ... ok
+test_export_roundtrip_and_formula_protection (test_scanner.ScannerTests.test_export_roundtrip_and_formula_protection) ... ok
+test_filters_use_content_only (test_scanner.ScannerTests.test_filters_use_content_only) ... ok
+test_interrupt_exports_collected_results (test_scanner.ScannerTests.test_interrupt_exports_collected_results) ... ok
+test_invalid_json_and_invalid_query (test_scanner.ScannerTests.test_invalid_json_and_invalid_query) ... ok
+test_pagination_cap_and_deduplication (test_scanner.ScannerTests.test_pagination_cap_and_deduplication) ... ok
+test_permission_error_is_not_retried (test_scanner.ScannerTests.test_permission_error_is_not_retried) ... ok
+test_query_error_continues_and_incomplete_sets_error (test_scanner.ScannerTests.test_query_error_continues_and_incomplete_sets_error) ... ok
+test_rate_limit_retry (test_scanner.ScannerTests.test_rate_limit_retry) ... ok
+test_request_parameters_and_text_match_header (test_scanner.ScannerTests.test_request_parameters_and_text_match_header) ... ok
+test_reset_header_and_max_wait (test_scanner.ScannerTests.test_reset_header_and_max_wait) ... ok
+test_secondary_limit_waits_at_least_minute (test_scanner.ScannerTests.test_secondary_limit_waits_at_least_minute) ... ok
+test_success_exhausts_limit_and_waits_before_next_page (test_scanner.ScannerTests.test_success_exhausts_limit_and_waits_before_next_page) ... ok
+test_terminal_control_characters_removed (test_scanner.ScannerTests.test_terminal_control_characters_removed) ... ok
+test_transient_errors_retried_and_bounded (test_scanner.ScannerTests.test_transient_errors_retried_and_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.032s
+
+OK
+
+Exit status: 0
