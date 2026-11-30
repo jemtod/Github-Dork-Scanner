@@ -1,0 +1,76 @@
+# Satu query per baris. Batasi dengan --repo untuk audit proyek Anda.
+filename:.env
+filename:config.php dbpassword
+filename:wp-config.php
+filename:id_rsa
+filename:credentials.json
+filename:secrets.yml
+extension:sql password
+filename:settings.py SECRET_KEY
+filename:.npmrc _auth
+filename:.git-credentials
+filename:.env.local
+filename:.env.production
+filename:.env.development
+filename:.env.staging
+filename:.env.backup
+filename:.env.example password
+filename:.env AWS_ACCESS_KEY_ID
+filename:.env AWS_SECRET_ACCESS_KEY
+filename:.env DATABASE_URL
+filename:.env API_KEY
+filename:.env JWT_SECRET
+filename:.env STRIPE_SECRET_KEY
+filename:config.php DB_PASSWORD
+filename:wp-config.php DB_PASSWORD
+filename:settings.py DATABASES
+filename:settings.py EMAIL_HOST_PASSWORD
+filename:database.yml password
+filename:secrets.yaml
+filename:secrets.json
+filename:appsettings.json ConnectionStrings
+filename:appsettings.Production.json
+filename:application.properties password
+filename:application.yml password
+filename:application.yaml secret
+filename:bootstrap.yml password
+filename:config.json api_key
+filename:config.yaml token
+filename:config.yml password
+filename:credentials
+path:.aws filename:credentials
+filename:.boto aws_secret_access_key
+filename:.s3cfg secret_key
+filename:service-account.json private_key
+filename:credentials.json private_key
+filename:terraform.tfvars secret
+filename:terraform.tfstate
+filename:terraform.tfstate.backup
+extension:tf password
+filename:docker-compose.yml password
+filename:docker-compose.yaml password
+filename:values.yaml password
+filename:.dockercfg
+filename:config.json auths
+path:.docker filename:config.json
+filename:.pypirc password
+filename:pip.conf password
+filename:.netrc
+filename:.npmrc _authToken
+filename:.yarnrc.yml npmAuthToken
+filename:NuGet.Config ClearTextPassword
+filename:settings.xml password
+filename:gradle.properties password
+filename:local.properties api
+filename:Web.config connectionString
+path:config filename:database.yml password
+filename:config.exs secret_key_base
+filename:prod.secret.exs
+filename:id_ed25519
+filename:id_dsa
+extension:pem PRIVATE
+extension:sql IDENTIFIED
+extension:sql PASSWORD
+filename:.travis.yml secure
+filename:Jenkinsfile credentials
+path:.github/workflows secret
